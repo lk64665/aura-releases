@@ -60,4 +60,4 @@ Installed copies check for updates at startup and periodically while running. To
 - If desktop attachment fails, fullscreen mode remains available.
 - Startup diagnostics are stored in `%LOCALAPPDATA%\AURA\startup-error.log`.
 
-[Report a problem](https://github.com/lk64665/aura-releases/issues/new). Include the AURA version, Windows version, theme, display setup, and steps to reproduce. Screenshots or a short recording help with visual issues.
+[Report a problem](https://github.com/lk64665/aura-releases/issues/new). Include the AURA version, Windows version, theme, display setup, and steps to reproduce. Screenshots or a short recording help with visual issues. Before posting publicly, redact account identifiers, access tokens, private file paths, and any sensitive information from screenshots or diagnostic logs. Do not upload Spotify credentials.
